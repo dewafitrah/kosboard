@@ -1,11 +1,11 @@
 # Performance Criteria
 
-| Target | How to measure | Result | Date / machine |
-| --- | --- | --- | --- |
-| 20 clients at once, no lost tasks | `python3 -m unittest -k 20_clients` | | |
-| Change visible on all screens within 1 s on Wi-Fi | Film two laptops with a phone, count the delay | | |
-| Response within 200 ms on the LAN | Timing command below | | |
-| Server memory below 256 MB | `ps -o rss= -p "$(pgrep -of taskboard.server)"` (in KB) | | |
+| Target | How to measure | 
+| --- | --- | 
+| 20 clients at once, no lost tasks | `python3 -m unittest -k 20_clients` |
+| Change visible on all screens within 1 s on Wi-Fi | Film two laptops with a phone, count the delay | 
+| Response within 200 ms on the LAN | Timing command below |
+| Server memory below 256 MB | `ps -o rss= -p "$(pgrep -of taskboard.server)"` (in KB) |
 
 Timing command (run from the project folder, server running):
 
