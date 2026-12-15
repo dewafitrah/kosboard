@@ -4,7 +4,7 @@ Multi-user GUI and TCP socket-based client-server Shared To-Do Board with live u
 
 ## Author
 
-Dewa (server, database, client, GUI, testing and documentation)
+Dewa Fitrah Fakhrusy Imron - 5025251113 (server, database, client, GUI, testing and documentation)
 
 ## Requirements
 
